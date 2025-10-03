@@ -1,0 +1,7 @@
+metric,value
+Total Counties,648.0
+High Risk Counties,307.0
+Low Risk Counties,341.0
+Average Risk Score,0.4757
+Model Accuracy,0.9753
+Total Features,21.0

@@ -1,0 +1,22 @@
+feature_id,feature,feature_category,mean_abs_shap,mean_shap,importance_tier
+1,mobility_disability_among_adults,Disabilities,2.3570845,-0.24806745,Very High
+2,any_disability_among_adults,Disabilities,1.0875393,-0.06098382,Very High
+3,obesity_among_adults,Metabolic Health,1.0676557,-0.06561517,Very High
+4,short_sleep_duration_among_adults,Health Behaviors,0.90540457,-0.009870678,Very High
+5,arthritis_among_adults,Chronic Diseases,0.8608985,0.1853165,Very High
+6,cognitive_disability_among_adults,Disabilities,0.8274249,-0.015183832,High
+7,depression_among_adults,Mental & Physical Health,0.54542124,0.013192156,High
+8,coronary_heart_disease_among_adults,Chronic Diseases,0.36449704,0.009376221,High
+9,binge_drinking_among_adults,Health Behaviors,0.25489205,-0.024330333,High
+10,current_asthma_among_adults,Chronic Diseases,0.17324188,-0.011313496,High
+11,diagnosed_diabetes_among_adults,Chronic Diseases,0.12345172,-0.02955038,Medium
+12,stroke_among_adults,Other,0.12093418,-0.004565628,Medium
+13,no_leisure-time_physical_activity_among_,Other,0.044721946,-0.0040142285,Medium
+14,self-care_disability_among_adults,Disabilities,0.04305241,0.0016606487,Medium
+15,vision_disability_among_adults,Disabilities,0.021196084,-0.00799038,Medium
+16,rural_urban_code,Other,0.019816365,-0.0010862814,Low
+17,pc_physicians_per_100k,Healthcare Workforce,0.018733297,-0.0062009245,Low
+18,unemployment_rate,Socioeconomic,0.015782373,0.002219952,Low
+19,hospital_beds_per_1000,Healthcare Facilities,0.012454788,-0.0029627641,Low
+20,healthcare_access_score,Other,0.0043628784,-0.0005801119,Low
+21,mental_health_providers,Healthcare Workforce,0.0013812729,0.0003808156,Low

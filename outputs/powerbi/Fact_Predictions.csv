@@ -1,0 +1,649 @@
+actual_class,predicted_class,risk_score,risk_category,county_fips,county_name,state_abbr,risk_tier
+1,1,0.99976045,High Risk,45039,Fairfield,SC,High
+1,1,0.99978226,High Risk,39073,Hocking,OH,High
+0,0,0.00023540098,Low Risk,20115,Marion,KS,Very Low
+0,0,0.00054219656,Low Risk,29077,Greene,MO,Very Low
+0,0,0.0002607733,Low Risk,8111,San Juan,CO,Very Low
+1,1,0.9995431,High Risk,13189,McDuffie,GA,High
+1,1,0.9995627,High Risk,28143,Tunica,MS,High
+1,1,0.72207016,High Risk,51650,Hampton City,VA,High
+1,1,0.99570054,High Risk,6047,Merced,CA,High
+1,1,0.9961051,High Risk,48485,Wichita,TX,High
+1,1,0.66879493,High Risk,17011,Bureau,IL,Moderate
+0,0,0.0017199322,Low Risk,17053,Ford,IL,Very Low
+0,0,0.00022318386,Low Risk,48121,Denton,TX,Very Low
+1,1,0.9997862,High Risk,37047,Columbus,NC,High
+1,1,0.96858764,High Risk,6021,Glenn,CA,High
+1,1,0.99906546,High Risk,5053,Grant,AR,High
+0,0,0.0013896597,Low Risk,53057,Skagit,WA,Very Low
+0,0,0.00063936383,Low Risk,16017,Bonner,ID,Very Low
+1,1,0.9997626,High Risk,21165,Menifee,KY,High
+0,0,0.0008319324,Low Risk,16035,Clearwater,ID,Very Low
+1,1,0.9754784,High Risk,47149,Rutherford,TN,High
+1,1,0.9995009,High Risk,13049,Charlton,GA,High
+0,0,0.00043305545,Low Risk,4013,Maricopa,AZ,Very Low
+0,0,0.00091008126,Low Risk,27023,Chippewa,MN,Very Low
+0,0,0.00063661096,Low Risk,27081,Lincoln,MN,Very Low
+1,1,0.9996555,High Risk,46102,Oglala Lakota,SD,High
+1,1,0.9953909,High Risk,48223,Hopkins,TX,High
+0,0,0.00040964948,Low Risk,27127,Redwood,MN,Very Low
+0,0,0.0012104322,Low Risk,50023,Washington,VT,Very Low
+1,1,0.9993175,High Risk,29031,Cape Girardeau,MO,High
+0,0,0.0003522174,Low Risk,34001,Atlantic,NJ,Very Low
+1,1,0.99946624,High Risk,48469,Victoria,TX,High
+1,1,0.99977237,High Risk,39111,Monroe,OH,High
+1,1,0.99977976,High Risk,54095,Tyler,WV,High
+0,0,0.001590798,Low Risk,13291,Union,GA,Very Low
+1,1,0.9997862,High Risk,47115,Marion,TN,High
+1,1,0.9949504,High Risk,20021,Cherokee,KS,High
+0,0,0.00022388165,Low Risk,48221,Hood,TX,Very Low
+1,1,0.9997787,High Risk,37155,Robeson,NC,High
+1,1,0.9876078,High Risk,37151,Randolph,NC,High
+0,0,0.00024163723,Low Risk,5007,Benton,AR,Very Low
+0,0,0.0021134596,Low Risk,72059,Guayanilla,PR,Very Low
+1,1,0.9995092,High Risk,40073,Kingfisher,OK,High
+0,0,0.0006420173,Low Risk,51085,Hanover,VA,Very Low
+1,1,0.9996575,High Risk,22001,Acadia,LA,High
+1,1,0.9988681,High Risk,48495,Winkler,TX,High
+1,1,0.9938968,High Risk,16023,Butte,ID,High
+0,0,0.11462851,Low Risk,55005,Barron,WI,Very Low
+0,0,0.00039256105,Low Risk,42091,Montgomery,PA,Very Low
+1,1,0.9997496,High Risk,18001,Adams,IN,High
+0,0,0.0005490737,Low Risk,19041,Clay,IA,Very Low
+1,1,0.9996464,High Risk,39167,Washington,OH,High
+0,0,0.49728134,Low Risk,20061,Geary,KS,Low
+1,1,0.99976665,High Risk,30003,Big Horn,MT,High
+1,1,0.99956924,High Risk,29083,Henry,MO,High
+0,0,0.00023915636,Low Risk,20173,Sedgwick,KS,Very Low
+0,0,0.00027226986,Low Risk,48085,Collin,TX,Very Low
+1,1,0.99727553,High Risk,47119,Maury,TN,High
+1,1,0.97728527,High Risk,39039,Defiance,OH,High
+0,0,0.0003005109,Low Risk,12071,Lee,FL,Very Low
+0,0,0.00060852553,Low Risk,36029,Erie,NY,Very Low
+0,0,0.00053435203,Low Risk,36117,Wayne,NY,Very Low
+1,1,0.9775613,High Risk,40003,Alfalfa,OK,High
+0,0,0.00032450267,Low Risk,8093,Park,CO,Very Low
+0,0,0.00028357608,Low Risk,18029,Dearborn,IN,Very Low
+1,1,0.9997757,High Risk,5061,Howard,AR,High
+1,1,0.9997626,High Risk,51690,Martinsville City,VA,High
+0,0,0.00310576,Low Risk,53065,Stevens,WA,Very Low
+1,1,0.9998016,High Risk,54051,Marshall,WV,High
+1,1,0.9997862,High Risk,47131,Obion,TN,High
+0,0,0.0023626685,Low Risk,72153,Yauco,PR,Very Low
+0,0,0.00053420436,Low Risk,46047,Fall River,SD,Very Low
+0,0,0.0004633987,Low Risk,16051,Jefferson,ID,Very Low
+1,1,0.99534625,High Risk,29121,Macon,MO,High
+0,0,0.00020849964,Low Risk,16081,Teton,ID,Very Low
+1,1,0.9997718,High Risk,1027,Clay,AL,High
+0,0,0.00034595086,Low Risk,38015,Burleigh,ND,Very Low
+1,1,0.9997559,High Risk,40055,Greer,OK,High
+0,0,0.0012528044,Low Risk,26115,Monroe,MI,Very Low
+1,1,0.9717757,High Risk,8009,Baca,CO,High
+1,1,0.8770121,High Risk,48327,Menard,TX,High
+0,0,0.045577656,Low Risk,55141,Wood,WI,Very Low
+1,1,0.99971753,High Risk,12023,Columbia,FL,High
+1,1,0.9918588,High Risk,13039,Camden,GA,High
+1,1,0.9994649,High Risk,28081,Lee,MS,High
+1,1,0.9991986,High Risk,13215,Muscogee,GA,High
+1,1,0.99842334,High Risk,29113,Lincoln,MO,High
+0,0,0.0007211238,Low Risk,8083,Montezuma,CO,Very Low
+0,0,0.00034909995,Low Risk,31039,Cuming,NE,Very Low
+1,1,0.99858296,High Risk,26033,Chippewa,MI,High
+1,1,0.9582465,High Risk,42063,Indiana,PA,High
+1,1,0.99961,High Risk,48449,Titus,TX,High
+0,0,0.00024335393,Low Risk,51145,Powhatan,VA,Very Low
+0,0,0.0017299224,Low Risk,47189,Wilson,TN,Very Low
+0,0,0.00023915636,Low Risk,36081,Queens,NY,Very Low
+1,1,0.9997738,High Risk,21181,Nicholas,KY,High
+0,0,0.00036946067,Low Risk,8001,Adams,CO,Very Low
+1,1,0.99980444,High Risk,39023,Clark,OH,High
+1,1,0.80551016,High Risk,37197,Yadkin,NC,High
+0,0,0.00023915636,Low Risk,12101,Pasco,FL,Very Low
+0,0,0.00024635097,Low Risk,46019,Butte,SD,Very Low
+0,0,0.01512253,Low Risk,16085,Valley,ID,Very Low
+0,0,0.0005647652,Low Risk,23031,York,ME,Very Low
+1,1,0.9993425,High Risk,48253,Jones,TX,High
+1,1,0.9997757,High Risk,21127,Lawrence,KY,High
+1,1,0.9873482,High Risk,6039,Madera,CA,High
+1,1,0.9727285,High Risk,20099,Labette,KS,High
+0,0,0.00022149789,Low Risk,2122,Kenai Peninsula (B),AK,Very Low
+0,0,0.00024276253,Low Risk,46059,Hand,SD,Very Low
+0,0,0.00039031802,Low Risk,36109,Tompkins,NY,Very Low
+1,1,0.99841547,High Risk,48455,Trinity,TX,High
+1,1,0.99975425,High Risk,13283,Treutlen,GA,High
+0,0,0.0006772336,Low Risk,31045,Dawes,NE,Very Low
+1,1,0.9742615,High Risk,13125,Glascock,GA,High
+0,0,0.0003586725,Low Risk,27115,Pine,MN,Very Low
+1,1,0.99976164,High Risk,21225,Union,KY,High
+0,0,0.0046042213,Low Risk,49041,Sevier,UT,Very Low
+0,0,0.00064051535,Low Risk,42129,Westmoreland,PA,Very Low
+0,0,0.0020037957,Low Risk,19069,Franklin,IA,Very Low
+0,0,0.0021591,Low Risk,72057,Guayama,PR,Very Low
+0,0,0.0002925751,Low Risk,8047,Gilpin,CO,Very Low
+0,0,0.00021656594,Low Risk,29019,Boone,MO,Very Low
+0,0,0.0010705527,Low Risk,16041,Franklin,ID,Very Low
+0,0,0.00037430483,Low Risk,36115,Washington,NY,Very Low
+0,0,0.00053010037,Low Risk,13089,DeKalb,GA,Very Low
+1,1,0.9992323,High Risk,21059,Daviess,KY,High
+0,0,0.0029293657,Low Risk,25003,Berkshire,MA,Very Low
+0,0,0.0002784987,Low Risk,26081,Kent,MI,Very Low
+0,0,0.00039928066,Low Risk,55021,Columbia,WI,Very Low
+0,0,0.0006923569,Low Risk,23015,Lincoln,ME,Very Low
+0,0,0.0029508588,Low Risk,19177,Van Buren,IA,Very Low
+0,0,0.00045809298,Low Risk,55049,Iowa,WI,Very Low
+0,0,0.31122485,Low Risk,45053,Jasper,SC,Low
+1,1,0.99956137,High Risk,37131,Northampton,NC,High
+0,0,0.013663381,Low Risk,20161,Riley,KS,Very Low
+0,0,0.00043197046,Low Risk,12061,Indian River,FL,Very Low
+0,0,0.000911967,Low Risk,49009,Daggett,UT,Very Low
+0,0,0.00035177649,Low Risk,9120,Greater Bridgeport PR,CT,Very Low
+0,0,0.00025839166,Low Risk,31025,Cass,NE,Very Low
+0,0,0.00020849964,Low Risk,13219,Oconee,GA,Very Low
+1,1,0.9414922,High Risk,53041,Lewis,WA,High
+1,1,0.9998016,High Risk,29069,Dunklin,MO,High
+0,0,0.009765258,Low Risk,51550,Chesapeake City,VA,Very Low
+1,1,0.9994758,High Risk,48013,Atascosa,TX,High
+0,0,0.0024841868,Low Risk,29095,Jackson,MO,Very Low
+1,1,0.99974805,High Risk,21063,Elliott,KY,High
+0,0,0.00022388165,Low Risk,56039,Teton,WY,Very Low
+0,0,0.0031162081,Low Risk,72127,San Juan,PR,Very Low
+0,0,0.3206414,Low Risk,8011,Bent,CO,Low
+1,1,0.999632,High Risk,37015,Bertie,NC,High
+0,0,0.015852999,Low Risk,35009,Curry,NM,Very Low
+1,1,0.999718,High Risk,40119,Payne,OK,High
+0,0,0.0031841495,Low Risk,18169,Wabash,IN,Very Low
+1,1,0.99971265,High Risk,20019,Chautauqua,KS,High
+0,0,0.0019313213,Low Risk,72065,Hatillo,PR,Very Low
+1,0,0.34830043,Low Risk,48337,Montague,TX,Low
+1,1,0.99942833,High Risk,5087,Madison,AR,High
+0,0,0.0002384078,Low Risk,8117,Summit,CO,Very Low
+0,0,0.0069217044,Low Risk,55079,Milwaukee,WI,Very Low
+0,0,0.0021918882,Low Risk,45007,Anderson,SC,Very Low
+1,1,0.99248767,High Risk,13257,Stephens,GA,High
+1,1,0.98795927,High Risk,42009,Bedford,PA,High
+1,1,0.9997466,High Risk,40153,Woodward,OK,High
+1,1,0.9995448,High Risk,13295,Walker,GA,High
+1,1,0.9998016,High Risk,22009,Avoyelles,LA,High
+0,0,0.0016363062,Low Risk,37069,Franklin,NC,Very Low
+0,0,0.00022797112,Low Risk,31011,Boone,NE,Very Low
+0,0,0.26294416,Low Risk,32011,Eureka,NV,Very Low
+0,0,0.003911138,Low Risk,31067,Gage,NE,Very Low
+1,1,0.9997738,High Risk,54109,Wyoming,WV,High
+1,1,0.894809,High Risk,51045,Craig,VA,High
+0,0,0.00030122083,Low Risk,39165,Warren,OH,Very Low
+0,0,0.0003145291,Low Risk,18037,Dubois,IN,Very Low
+1,1,0.9997943,High Risk,39007,Ashtabula,OH,High
+1,1,0.9996288,High Risk,28151,Washington,MS,High
+0,1,0.74803644,High Risk,12065,Jefferson,FL,High
+0,0,0.3255785,Low Risk,19179,Wapello,IA,Low
+1,1,0.999747,High Risk,22043,Grant,LA,High
+0,0,0.014040208,Low Risk,56025,Natrona,WY,Very Low
+1,1,0.99516284,High Risk,18017,Cass,IN,High
+1,1,0.9990798,High Risk,23025,Somerset,ME,High
+1,1,0.9994968,High Risk,46137,Ziebach,SD,High
+0,0,0.00031781557,Low Risk,26083,Keweenaw,MI,Very Low
+0,0,0.001114037,Low Risk,18031,Decatur,IN,Very Low
+0,0,0.0007221712,Low Risk,26003,Alger,MI,Very Low
+1,1,0.99243355,High Risk,55003,Ashland,WI,High
+0,0,0.00029527282,Low Risk,56003,Big Horn,WY,Very Low
+0,0,0.0002946387,Low Risk,17089,Kane,IL,Very Low
+0,0,0.00038485118,Low Risk,53061,Snohomish,WA,Very Low
+0,0,0.00033508774,Low Risk,36021,Columbia,NY,Very Low
+0,0,0.00021581232,Low Risk,56019,Johnson,WY,Very Low
+0,0,0.00047214146,Low Risk,19107,Keokuk,IA,Very Low
+0,0,0.0021134596,Low Risk,72135,Toa Alta,PR,Very Low
+0,0,0.00023668466,Low Risk,8067,La Plata,CO,Very Low
+0,0,0.00021855294,Low Risk,12109,St. Johns,FL,Very Low
+1,1,0.9997626,High Risk,21197,Powell,KY,High
+1,1,0.96415395,High Risk,55075,Marinette,WI,High
+0,0,0.00033291453,Low Risk,27147,Steele,MN,Very Low
+1,1,0.99936956,High Risk,48463,Uvalde,TX,High
+0,0,0.00025914318,Low Risk,27171,Wright,MN,Very Low
+1,1,0.8796547,High Risk,51071,Giles,VA,High
+1,1,0.9974619,High Risk,51139,Page,VA,High
+1,1,0.9997862,High Risk,45087,Union,SC,High
+0,0,0.0004635405,Low Risk,49011,Davis,UT,Very Low
+1,1,0.99977046,High Risk,40113,Osage,OK,High
+0,0,0.0004551853,Low Risk,56009,Converse,WY,Very Low
+1,1,0.99943405,High Risk,48369,Parmer,TX,High
+1,1,0.9997663,High Risk,48403,Sabine,TX,High
+1,1,0.99806434,High Risk,29173,Ralls,MO,High
+0,0,0.00025276712,Low Risk,31077,Greeley,NE,Very Low
+1,1,0.9997689,High Risk,1049,DeKalb,AL,High
+0,0,0.000490852,Low Risk,26065,Ingham,MI,Very Low
+0,0,0.0003553444,Low Risk,48301,Loving,TX,Very Low
+1,1,0.9998016,High Risk,39087,Lawrence,OH,High
+1,1,0.89577025,High Risk,48359,Oldham,TX,High
+0,0,0.00024816455,Low Risk,55133,Waukesha,WI,Very Low
+1,1,0.99974805,High Risk,1023,Choctaw,AL,High
+1,1,0.999076,High Risk,18065,Henry,IN,High
+1,1,0.99976593,High Risk,47083,Houston,TN,High
+1,0,0.19552709,Low Risk,47021,Cheatham,TN,Very Low
+0,0,0.06414595,Low Risk,32003,Clark,NV,Very Low
+0,0,0.00020849964,Low Risk,56033,Sheridan,WY,Very Low
+1,1,0.999681,High Risk,13021,Bibb,GA,High
+0,0,0.00039450265,Low Risk,53029,Island,WA,Very Low
+0,0,0.09955958,Low Risk,48021,Bastrop,TX,Very Low
+0,0,0.0002457436,Low Risk,13177,Lee,GA,Very Low
+0,0,0.0012753068,Low Risk,38009,Bottineau,ND,Very Low
+1,1,0.9995864,High Risk,22011,Beauregard,LA,High
+0,0,0.0002392403,Low Risk,30049,Lewis and Clark,MT,Very Low
+0,0,0.00047924218,Low Risk,27121,Pope,MN,Very Low
+0,0,0.1627549,Low Risk,51065,Fluvanna,VA,Very Low
+0,0,0.0002241151,Low Risk,12117,Seminole,FL,Very Low
+1,1,0.9997286,High Risk,54035,Jackson,WV,High
+0,1,0.7948259,High Risk,42031,Clarion,PA,High
+0,0,0.013565723,Low Risk,39133,Portage,OH,Very Low
+1,1,0.9985813,High Risk,16079,Shoshone,ID,High
+1,1,0.9997757,High Risk,1035,Conecuh,AL,High
+0,0,0.00032347997,Low Risk,38067,Pembina,ND,Very Low
+0,0,0.00059062033,Low Risk,13121,Fulton,GA,Very Low
+0,0,0.0002441667,Low Risk,20143,Ottawa,KS,Very Low
+1,1,0.9996037,High Risk,13279,Toombs,GA,High
+1,0,0.03392914,Low Risk,55115,Shawano,WI,Very Low
+0,0,0.00021703291,Low Risk,37037,Chatham,NC,Very Low
+1,1,0.9997862,High Risk,21119,Knott,KY,High
+0,0,0.000832173,Low Risk,8029,Delta,CO,Very Low
+1,1,0.76178294,High Risk,23017,Oxford,ME,High
+0,0,0.011817814,Low Risk,48477,Washington,TX,Very Low
+0,0,0.00021855294,Low Risk,51095,James City,VA,Very Low
+1,1,0.99631196,High Risk,40027,Cleveland,OK,High
+1,1,0.9996351,High Risk,28025,Clay,MS,High
+0,0,0.0016847276,Low Risk,55033,Dunn,WI,Very Low
+0,0,0.0004682839,Low Risk,31143,Polk,NE,Very Low
+0,0,0.00034101552,Low Risk,1117,Shelby,AL,Very Low
+0,0,0.00022404629,Low Risk,20083,Hodgeman,KS,Very Low
+0,0,0.0029236542,Low Risk,18099,Marshall,IN,Very Low
+0,0,0.0075121135,Low Risk,20117,Marshall,KS,Very Low
+0,0,0.00023297252,Low Risk,31141,Platte,NE,Very Low
+1,1,0.99979824,High Risk,22031,De Soto,LA,High
+1,1,0.9997862,High Risk,54047,McDowell,WV,High
+0,0,0.0016454785,Low Risk,41013,Crook,OR,Very Low
+1,1,0.9997738,High Risk,21129,Lee,KY,High
+1,1,0.9997471,High Risk,51057,Essex,VA,High
+0,0,0.0019313213,Low Risk,72073,Jayuya,PR,Very Low
+0,0,0.00020849964,Low Risk,49043,Summit,UT,Very Low
+1,1,0.9998016,High Risk,39145,Scioto,OH,High
+1,1,0.999348,High Risk,42113,Sullivan,PA,High
+0,0,0.0002643384,Low Risk,19033,Cerro Gordo,IA,Very Low
+0,0,0.00030568216,Low Risk,51041,Chesterfield,VA,Very Low
+0,0,0.00051945564,Low Risk,31051,Dixon,NE,Very Low
+0,0,0.010290821,Low Risk,21179,Nelson,KY,Very Low
+1,1,0.99978596,High Risk,39053,Gallia,OH,High
+1,1,0.81760216,High Risk,18181,White,IN,High
+0,0,0.0009861713,Low Risk,36083,Rensselaer,NY,Very Low
+0,0,0.00023304408,Low Risk,34019,Hunterdon,NJ,Very Low
+0,0,0.00021703291,Low Risk,37135,Orange,NC,Very Low
+1,1,0.99951065,High Risk,39171,Williams,OH,High
+0,0,0.0024535789,Low Risk,19091,Humboldt,IA,Very Low
+0,0,0.0021134596,Low Risk,72033,Catano,PR,Very Low
+0,0,0.00027429982,Low Risk,20195,Trego,KS,Very Low
+0,0,0.0002490311,Low Risk,27139,Scott,MN,Very Low
+0,0,0.00035351407,Low Risk,27043,Faribault,MN,Very Low
+0,0,0.0002384078,Low Risk,19103,Johnson,IA,Very Low
+1,0,0.031963408,Low Risk,51175,Southampton,VA,Very Low
+0,0,0.0005694955,Low Risk,49017,Garfield,UT,Very Low
+0,0,0.00032361198,Low Risk,27141,Sherburne,MN,Very Low
+0,0,0.25810874,Low Risk,16067,Minidoka,ID,Very Low
+1,1,0.7214848,High Risk,42055,Franklin,PA,High
+1,1,0.999762,High Risk,40023,Choctaw,OK,High
+1,0,0.10763151,Low Risk,41069,Wheeler,OR,Very Low
+1,1,0.9997727,High Risk,5005,Baxter,AR,High
+1,1,0.9979699,High Risk,13079,Crawford,GA,High
+0,0,0.00035968554,Low Risk,27035,Crow Wing,MN,Very Low
+0,0,0.0003744035,Low Risk,48205,Hartley,TX,Very Low
+1,1,0.9997738,High Risk,47151,Scott,TN,High
+0,0,0.0005540692,Low Risk,37057,Davidson,NC,Very Low
+1,1,0.9994809,High Risk,28105,Oktibbeha,MS,High
+1,1,0.9997398,High Risk,22019,Calcasieu,LA,High
+0,0,0.0043389387,Low Risk,12103,Pinellas,FL,Very Low
+0,0,0.00064061396,Low Risk,30023,Deer Lodge,MT,Very Low
+0,0,0.00021703291,Low Risk,13117,Forsyth,GA,Very Low
+1,1,0.9997917,High Risk,54107,Wood,WV,High
+1,1,0.99845684,High Risk,20175,Seward,KS,High
+0,0,0.00032074226,Low Risk,12119,Sumter,FL,Very Low
+0,0,0.0011886514,Low Risk,24033,Prince George's,MD,Very Low
+1,1,0.99977976,High Risk,48351,Newton,TX,High
+1,1,0.99975103,High Risk,39143,Sandusky,OH,High
+1,1,0.9995796,High Risk,28029,Copiah,MS,High
+1,1,0.9997862,High Risk,21043,Carter,KY,High
+0,0,0.00042976261,Low Risk,9003,Hartford,CT,Very Low
+1,1,0.99975425,High Risk,1063,Greene,AL,High
+0,0,0.00029460722,Low Risk,51600,Fairfax City,VA,Very Low
+0,0,0.00033460636,Low Risk,26015,Barry,MI,Very Low
+0,0,0.0018501927,Low Risk,18081,Johnson,IN,Very Low
+1,1,0.9998016,High Risk,51027,Buchanan,VA,High
+1,1,0.99977976,High Risk,54021,Gilmer,WV,High
+0,0,0.00021703291,Low Risk,18057,Hamilton,IN,Very Low
+0,0,0.00022464458,Low Risk,6061,Placer,CA,Very Low
+1,1,0.99975425,High Risk,13319,Wilkinson,GA,High
+1,1,0.98800164,High Risk,55137,Waushara,WI,High
+0,0,0.00033273431,Low Risk,24047,Worcester,MD,Very Low
+1,1,0.9997862,High Risk,40147,Washington,OK,High
+1,1,0.94844925,High Risk,51630,Fredericksburg City,VA,High
+1,1,0.9997949,High Risk,30085,Roosevelt,MT,High
+0,0,0.00027188956,Low Risk,45091,York,SC,Very Low
+0,0,0.0005016747,Low Risk,30011,Carter,MT,Very Low
+1,1,0.9995134,High Risk,48239,Jackson,TX,High
+1,1,0.6878136,High Risk,51820,Waynesboro City,VA,Moderate
+0,0,0.043101504,Low Risk,28121,Rankin,MS,Very Low
+1,1,0.98956794,High Risk,48201,Harris,TX,High
+1,1,0.9144342,High Risk,26025,Calhoun,MI,High
+1,1,0.99961275,High Risk,13099,Early,GA,High
+0,0,0.00039031802,Low Risk,6109,Tuolumne,CA,Very Low
+0,0,0.00025262014,Low Risk,46073,Jerauld,SD,Very Low
+0,0,0.0026998278,Low Risk,19137,Montgomery,IA,Very Low
+0,0,0.00046672105,Low Risk,44001,Bristol,RI,Very Low
+1,1,0.9997825,High Risk,1055,Etowah,AL,High
+0,0,0.0002684424,Low Risk,38023,Divide,ND,Very Low
+1,1,0.99947685,High Risk,48415,Scurry,TX,High
+0,0,0.00082339393,Low Risk,19181,Warren,IA,Very Low
+0,0,0.0002384078,Low Risk,46127,Union,SD,Very Low
+1,1,0.99561864,High Risk,37161,Rutherford,NC,High
+1,1,0.99975854,High Risk,5109,Pike,AR,High
+1,1,0.9995658,High Risk,37163,Sampson,NC,High
+1,1,0.9996799,High Risk,45029,Colleton,SC,High
+1,1,0.9997757,High Risk,5017,Chicot,AR,High
+1,1,0.99720144,High Risk,51031,Campbell,VA,High
+1,1,0.999164,High Risk,45027,Clarendon,SC,High
+1,1,0.9997626,High Risk,40029,Coal,OK,High
+1,1,0.9997887,High Risk,5083,Logan,AR,High
+1,1,0.99954575,High Risk,28147,Walthall,MS,High
+1,0,0.029137818,Low Risk,47065,Hamilton,TN,Very Low
+0,0,0.00097655226,Low Risk,30105,Valley,MT,Very Low
+0,0,0.00102931,Low Risk,53023,Garfield,WA,Very Low
+1,1,0.999762,High Risk,40063,Hughes,OK,High
+0,0,0.030153038,Low Risk,42015,Bradford,PA,Very Low
+0,0,0.08886864,Low Risk,45055,Kershaw,SC,Very Low
+1,1,0.99950373,High Risk,26129,Ogemaw,MI,High
+0,0,0.00061979704,Low Risk,50015,Lamoille,VT,Very Low
+0,0,0.00055681076,Low Risk,9130,Lower CT River Valley PR,CT,Very Low
+1,1,0.9995758,High Risk,5023,Cleburne,AR,High
+1,1,0.9988482,High Risk,55047,Green Lake,WI,High
+1,1,0.9997843,High Risk,39075,Holmes,OH,High
+1,1,0.9997894,High Risk,38079,Rolette,ND,High
+1,1,0.9996176,High Risk,46121,Todd,SD,High
+0,0,0.00025262014,Low Risk,38007,Billings,ND,Very Low
+1,1,0.96734,High Risk,42035,Clinton,PA,High
+0,0,0.00027658054,Low Risk,36027,Dutchess,NY,Very Low
+1,1,0.86820215,High Risk,36035,Fulton,NY,High
+0,0,0.0003188152,Low Risk,13281,Towns,GA,Very Low
+0,0,0.00029218904,Low Risk,38057,Mercer,ND,Very Low
+1,1,0.9995146,High Risk,48087,Collingsworth,TX,High
+1,1,0.9997913,High Risk,54057,Mineral,WV,High
+0,0,0.0010177279,Low Risk,30061,Mineral,MT,Very Low
+0,0,0.060965266,Low Risk,51021,Bland,VA,Very Low
+0,0,0.0016549621,Low Risk,19145,Page,IA,Very Low
+1,1,0.99937856,High Risk,13245,Richmond,GA,High
+1,1,0.999496,High Risk,21021,Boyle,KY,High
+0,0,0.0049364087,Low Risk,39043,Erie,OH,Very Low
+0,0,0.0011145084,Low Risk,37147,Pitt,NC,Very Low
+1,1,0.9996954,High Risk,13019,Berrien,GA,High
+1,1,0.99829656,High Risk,48203,Harrison,TX,High
+1,1,0.99959177,High Risk,48505,Zapata,TX,High
+0,0,0.00037114866,Low Risk,17129,Menard,IL,Very Low
+0,0,0.0015549451,Low Risk,1003,Baldwin,AL,Very Low
+1,1,0.99873763,High Risk,48163,Frio,TX,High
+1,1,0.99754,High Risk,51049,Cumberland,VA,High
+0,0,0.0014833113,Low Risk,50025,Windham,VT,Very Low
+1,1,0.9997862,High Risk,54059,Mingo,WV,High
+1,1,0.9997919,High Risk,39047,Fayette,OH,High
+0,0,0.00033633836,Low Risk,25001,Barnstable,MA,Very Low
+1,1,0.938347,High Risk,29063,DeKalb,MO,High
+1,1,0.99980444,High Risk,22077,Pointe Coupee,LA,High
+0,0,0.033043794,Low Risk,36019,Clinton,NY,Very Low
+0,0,0.0021134596,Low Risk,72085,Las Piedras,PR,Very Low
+0,0,0.048542295,Low Risk,18109,Morgan,IN,Very Low
+0,0,0.00058132375,Low Risk,27069,Kittson,MN,Very Low
+1,1,0.99738187,High Risk,29219,Warren,MO,High
+1,1,0.99975914,High Risk,39115,Morgan,OH,High
+0,0,0.0019313213,Low Risk,72027,Camuy,PR,Very Low
+0,0,0.0011965882,Low Risk,42003,Allegheny,PA,Very Low
+1,1,0.9997862,High Risk,21193,Perry,KY,High
+1,1,0.9997445,High Risk,37185,Warren,NC,High
+1,1,0.9997731,High Risk,5081,Little River,AR,High
+1,1,0.9931886,High Risk,55057,Juneau,WI,High
+0,0,0.0005293765,Low Risk,18105,Monroe,IN,Very Low
+0,0,0.0007414338,Low Risk,19129,Mills,IA,Very Low
+0,0,0.18320566,Low Risk,45003,Aiken,SC,Very Low
+1,1,0.998021,High Risk,22033,East Baton Rouge,LA,High
+0,0,0.04735694,Low Risk,18089,Lake,IN,Very Low
+1,1,0.9997398,High Risk,28131,Stone,MS,High
+0,0,0.0013459751,Low Risk,38033,Golden Valley,ND,Very Low
+0,0,0.00093590684,Low Risk,36069,Ontario,NY,Very Low
+0,0,0.00040959226,Low Risk,38035,Grand Forks,ND,Very Low
+1,1,0.8312321,High Risk,53027,Grays Harbor,WA,High
+0,0,0.00025322687,Low Risk,28089,Madison,MS,Very Low
+1,1,0.99263644,High Risk,48421,Sherman,TX,High
+0,0,0.07590478,Low Risk,32019,Lyon,NV,Very Low
+1,1,0.9892181,High Risk,17025,Clay,IL,High
+0,0,0.006917333,Low Risk,20111,Lyon,KS,Very Low
+1,1,0.9997862,High Risk,22119,Webster,LA,High
+1,1,0.9997048,High Risk,51185,Tazewell,VA,High
+1,1,0.99936837,High Risk,48183,Gregg,TX,High
+1,1,0.99947816,High Risk,37105,Lee,NC,High
+1,1,0.9997862,High Risk,21095,Harlan,KY,High
+0,0,0.00033369556,Low Risk,17049,Effingham,IL,Very Low
+0,0,0.0015791543,Low Risk,55069,Lincoln,WI,Very Low
+0,0,0.00025262014,Low Risk,38091,Steele,ND,Very Low
+1,1,0.7119185,High Risk,22005,Ascension,LA,High
+1,1,0.9955884,High Risk,48285,Lavaca,TX,High
+0,0,0.00026440367,Low Risk,51153,Prince William,VA,Very Low
+0,0,0.00022736007,Low Risk,8015,Chaffee,CO,Very Low
+0,0,0.00022464458,Low Risk,17111,McHenry,IL,Very Low
+0,0,0.0022868935,Low Risk,53009,Clallam,WA,Very Low
+1,1,0.9997862,High Risk,5093,Mississippi,AR,High
+0,0,0.00042976261,Low Risk,9001,Fairfield,CT,Very Low
+1,1,0.8642982,High Risk,16087,Washington,ID,High
+0,0,0.0010763899,Low Risk,19097,Jackson,IA,Very Low
+0,0,0.4522536,Low Risk,51685,Manassas Park City,VA,Low
+0,0,0.002154157,Low Risk,29041,Chariton,MO,Very Low
+0,0,0.041884143,Low Risk,32017,Lincoln,NV,Very Low
+1,1,0.9997377,High Risk,29185,St. Clair,MO,High
+1,1,0.99980444,High Risk,39003,Allen,OH,High
+1,1,0.9997931,High Risk,38085,Sioux,ND,High
+1,0,0.48011997,Low Risk,53049,Pacific,WA,Low
+1,1,0.99908245,High Risk,29117,Livingston,MO,High
+1,1,0.8947468,High Risk,41025,Harney,OR,High
+0,0,0.00037547332,Low Risk,24035,Queen Anne's,MD,Very Low
+0,0,0.0024729066,Low Risk,53063,Spokane,WA,Very Low
+1,1,0.9997751,High Risk,47077,Henderson,TN,High
+1,1,0.99978334,High Risk,5033,Crawford,AR,High
+1,0,0.43749067,Low Risk,47037,Davidson,TN,Low
+0,0,0.0045048865,Low Risk,30109,Wibaux,MT,Very Low
+1,1,0.99907434,High Risk,29225,Webster,MO,High
+1,1,0.99821556,High Risk,29127,Marion,MO,High
+1,1,0.9996537,High Risk,12013,Calhoun,FL,High
+1,1,0.9997696,High Risk,5101,Newton,AR,High
+0,0,0.0021134596,Low Risk,72007,Aguas Buenas,PR,Very Low
+0,0,0.09538579,Low Risk,48299,Llano,TX,Very Low
+1,1,0.99977285,High Risk,5071,Johnson,AR,High
+1,1,0.9997223,High Risk,48373,Polk,TX,High
+0,0,0.0004025221,Low Risk,31079,Hall,NE,Very Low
+1,1,0.99951327,High Risk,29053,Cooper,MO,High
+0,0,0.0040298533,Low Risk,12095,Orange,FL,Very Low
+1,1,0.99864787,High Risk,37127,Nash,NC,High
+0,0,0.033181865,Low Risk,30071,Phillips,MT,Very Low
+1,1,0.99980444,High Risk,39065,Hardin,OH,High
+0,0,0.00020996016,Low Risk,2220,Sitka (B),AK,Very Low
+1,1,0.99445975,High Risk,2198,Prince of Wales-Hyde,AK,High
+1,1,0.97410655,High Risk,17201,Winnebago,IL,High
+0,0,0.00030893687,Low Risk,51678,Lexington City,VA,Very Low
+0,0,0.061106447,Low Risk,26137,Otsego,MI,Very Low
+0,0,0.010142013,Low Risk,27079,Le Sueur,MN,Very Low
+0,0,0.00076505454,Low Risk,8125,Yuma,CO,Very Low
+1,1,0.99952626,High Risk,48433,Stonewall,TX,High
+1,1,0.9698789,High Risk,16061,Lewis,ID,High
+0,0,0.00026573907,Low Risk,31041,Custer,NE,Very Low
+0,0,0.0003348329,Low Risk,48397,Rockwall,TX,Very Low
+0,0,0.0015248967,Low Risk,51177,Spotsylvania,VA,Very Low
+0,0,0.00049451535,Low Risk,39159,Union,OH,Very Low
+1,1,0.9997228,High Risk,40103,Noble,OK,High
+0,0,0.000284509,Low Risk,19063,Emmet,IA,Very Low
+1,1,0.99499315,High Risk,24043,Washington,MD,High
+0,0,0.0017995936,Low Risk,27089,Marshall,MN,Very Low
+1,1,0.99976104,High Risk,29079,Grundy,MO,High
+0,0,0.0005591002,Low Risk,31027,Cedar,NE,Very Low
+1,1,0.99974805,High Risk,21007,Ballard,KY,High
+0,0,0.0004396631,Low Risk,17125,Mason,IL,Very Low
+0,0,0.0021134596,Low Risk,72075,Juana Diaz,PR,Very Low
+0,0,0.00024808836,Low Risk,38071,Ramsey,ND,Very Low
+1,1,0.9997949,High Risk,22085,Sabine,LA,High
+0,0,0.0002684424,Low Risk,38049,McHenry,ND,Very Low
+0,0,0.0011268476,Low Risk,24015,Cecil,MD,Very Low
+0,1,0.9192824,High Risk,32033,White Pine,NV,High
+0,0,0.00045761443,Low Risk,55055,Jefferson,WI,Very Low
+1,1,0.99976414,High Risk,22021,Caldwell,LA,High
+1,1,0.999476,High Risk,48445,Terry,TX,High
+1,1,0.9997677,High Risk,13253,Seminole,GA,High
+1,1,0.9997757,High Risk,1017,Chambers,AL,High
+1,1,0.91520053,High Risk,48257,Kaufman,TX,High
+0,0,0.00020849964,Low Risk,20113,McPherson,KS,Very Low
+0,0,0.00070851383,Low Risk,9180,Southeastern CT PR,CT,Very Low
+1,1,0.9997787,High Risk,1065,Hale,AL,High
+1,1,0.9928227,High Risk,54079,Putnam,WV,High
+1,1,0.9994993,High Risk,47157,Shelby,TN,High
+1,1,0.9945799,High Risk,26011,Arenac,MI,High
+1,1,0.99973994,High Risk,48079,Cochran,TX,High
+1,1,0.99715436,High Risk,55059,Kenosha,WI,High
+0,0,0.073810995,Low Risk,36009,Cattaraugus,NY,Very Low
+0,0,0.0005087054,Low Risk,56013,Fremont,WY,Very Low
+1,1,0.97966087,High Risk,16047,Gooding,ID,High
+1,1,0.99831736,High Risk,48083,Coleman,TX,High
+0,0,0.0033469638,Low Risk,27083,Lyon,MN,Very Low
+0,0,0.0003856452,Low Risk,19077,Guthrie,IA,Very Low
+1,1,0.99955696,High Risk,28135,Tallahatchie,MS,High
+0,0,0.00023454113,Low Risk,18005,Bartholomew,IN,Very Low
+1,0,0.26809877,Low Risk,39025,Clermont,OH,Very Low
+0,0,0.00021855294,Low Risk,48491,Williamson,TX,Very Low
+0,0,0.00021934183,Low Risk,56001,Albany,WY,Very Low
+1,1,0.9993826,High Risk,13301,Warren,GA,High
+0,0,0.48176065,Low Risk,13059,Clarke,GA,Low
+1,1,0.9920685,High Risk,18155,Switzerland,IN,High
+1,1,0.999476,High Risk,48191,Hall,TX,High
+0,0,0.00021779076,Low Risk,18011,Boone,IN,Very Low
+0,0,0.003496138,Low Risk,50005,Caledonia,VT,Very Low
+0,0,0.00022797112,Low Risk,8065,Lake,CO,Very Low
+1,1,0.99969757,High Risk,13165,Jenkins,GA,High
+0,0,0.0013819035,Low Risk,51113,Madison,VA,Very Low
+0,0,0.0019313213,Low Risk,72067,Hormigueros,PR,Very Low
+1,0,0.07258809,Low Risk,19115,Louisa,IA,Very Low
+0,0,0.018133806,Low Risk,18123,Perry,IN,Very Low
+0,0,0.00026132085,Low Risk,31005,Arthur,NE,Very Low
+0,0,0.0021134596,Low Risk,72101,Morovis,PR,Very Low
+0,0,0.0009023044,Low Risk,27001,Aitkin,MN,Very Low
+1,1,0.9884089,High Risk,18077,Jefferson,IN,High
+0,0,0.00027206301,Low Risk,51683,Manassas City,VA,Very Low
+1,1,0.9980469,High Risk,51181,Surry,VA,High
+0,0,0.0038980409,Low Risk,49039,Sanpete,UT,Very Low
+1,1,0.9997862,High Risk,5029,Conway,AR,High
+0,0,0.00022797112,Low Risk,46107,Potter,SD,Very Low
+0,0,0.00049765897,Low Risk,44009,Washington,RI,Very Low
+1,1,0.99979466,High Risk,51105,Lee,VA,High
+0,0,0.00059062033,Low Risk,34007,Camden,NJ,Very Low
+1,1,0.7626044,High Risk,36057,Montgomery,NY,High
+1,1,0.9996896,High Risk,5137,Stone,AR,High
+0,0,0.00076172897,Low Risk,55035,Eau Claire,WI,Very Low
+0,0,0.00964767,Low Risk,39173,Wood,OH,Very Low
+1,1,0.9977169,High Risk,47147,Robertson,TN,High
+1,1,0.99944204,High Risk,48109,Culberson,TX,High
+1,1,0.9995009,High Risk,13315,Wilcox,GA,High
+0,0,0.0002561024,Low Risk,46039,Deuel,SD,Very Low
+0,0,0.00048776038,Low Risk,38021,Dickey,ND,Very Low
+0,0,0.0007080413,Low Risk,37109,Lincoln,NC,Very Low
+1,1,0.8538334,High Risk,30041,Hill,MT,High
+1,1,0.9997751,High Risk,40041,Delaware,OK,High
+0,0,0.0012606748,Low Risk,36015,Chemung,NY,Very Low
+1,1,0.9373124,High Risk,26123,Newaygo,MI,High
+0,0,0.00027188956,Low Risk,37025,Cabarrus,NC,Very Low
+1,1,0.9997862,High Risk,5035,Crittenden,AR,High
+1,1,0.99976164,High Risk,5049,Fulton,AR,High
+1,1,0.9997931,High Risk,39105,Meigs,OH,High
+0,0,0.0021134596,Low Risk,72107,Orocovis,PR,Very Low
+1,1,0.9997596,High Risk,47057,Grainger,TN,High
+0,0,0.00044852548,Low Risk,18059,Hancock,IN,Very Low
+0,0,0.2592898,Low Risk,20005,Atchison,KS,Very Low
+0,0,0.048730325,Low Risk,37001,Alamance,NC,Very Low
+1,1,0.9997801,High Risk,39125,Paulding,OH,High
+0,0,0.0004974934,Low Risk,49035,Salt Lake,UT,Very Low
+1,1,0.99974805,High Risk,21219,Todd,KY,High
+0,0,0.0051542264,Low Risk,19085,Harrison,IA,Very Low
+0,0,0.084617764,Low Risk,42099,Perry,PA,Very Low
+1,1,0.99974006,High Risk,29035,Carter,MO,High
+0,0,0.0005256134,Low Risk,55093,Pierce,WI,Very Low
+1,1,0.9997825,High Risk,12107,Putnam,FL,High
+0,0,0.010133817,Low Risk,25005,Bristol,MA,Very Low
+1,1,0.9997218,High Risk,51011,Appomattox,VA,High
+1,1,0.9996376,High Risk,48349,Navarro,TX,High
+1,1,0.99980444,High Risk,39031,Coshocton,OH,High
+0,0,0.00051245105,Low Risk,38081,Sargent,ND,Very Low
+0,0,0.00043098396,Low Risk,55007,Bayfield,WI,Very Low
+0,0,0.00024276253,Low Risk,19165,Shelby,IA,Very Low
+1,1,0.99957067,High Risk,39069,Henry,OH,High
+1,1,0.99952304,High Risk,13007,Baker,GA,High
+1,1,0.9997862,High Risk,54067,Nicholas,WV,High
+1,0,0.17879759,Low Risk,27013,Blue Earth,MN,Very Low
+0,0,0.0024296527,Low Risk,36047,Kings,NY,Very Low
+1,1,0.9998016,High Risk,29091,Howell,MO,High
+1,1,0.99947447,High Risk,48165,Gaines,TX,High
+0,0,0.00023304408,Low Risk,51013,Arlington,VA,Very Low
+0,0,0.00028314217,Low Risk,12115,Sarasota,FL,Very Low
+0,0,0.00031651626,Low Risk,2063,Chugach (CA),AK,Very Low
+0,0,0.00021703291,Low Risk,45045,Greenville,SC,Very Low
+1,1,0.99980444,High Risk,39015,Brown,OH,High
+0,0,0.00022464458,Low Risk,48259,Kendall,TX,Very Low
+0,0,0.00021626118,Low Risk,26111,Midland,MI,Very Low
+0,0,0.00057568424,Low Risk,20015,Butler,KS,Very Low
+1,1,0.990815,High Risk,26007,Alpena,MI,High
+1,1,0.9997738,High Risk,40095,Marshall,OK,High
+0,0,0.00020996016,Low Risk,56015,Goshen,WY,Very Low
+1,1,0.99866045,High Risk,48247,Jim Hogg,TX,High
+0,0,0.00021230841,Low Risk,20097,Kiowa,KS,Very Low
+1,1,0.9997862,High Risk,47029,Cocke,TN,High
+0,0,0.0004185193,Low Risk,13047,Catoosa,GA,Very Low
+0,1,0.62158334,High Risk,31111,Lincoln,NE,Moderate
+1,1,0.9997862,High Risk,1091,Marengo,AL,High
+1,1,0.99974805,High Risk,13269,Taylor,GA,High
+0,0,0.0088256635,Low Risk,41055,Sherman,OR,Very Low
+0,0,0.00021703291,Low Risk,24031,Montgomery,MD,Very Low
+1,1,0.99979764,High Risk,29215,Texas,MO,High
+0,1,0.537921,High Risk,6035,Lassen,CA,Moderate
+1,1,0.9502137,High Risk,18175,Washington,IN,High
+1,1,0.99963844,High Risk,48143,Erath,TX,High
+1,1,0.99974805,High Risk,40033,Cotton,OK,High
+1,1,0.99980444,High Risk,29217,Vernon,MO,High
+1,1,0.95115113,High Risk,55037,Florence,WI,High
+1,1,0.99972266,High Risk,28015,Carroll,MS,High
+0,0,0.00020922771,Low Risk,56029,Park,WY,Very Low
+0,0,0.0010888915,Low Risk,49047,Uintah,UT,Very Low
+1,1,0.94720846,High Risk,1077,Lauderdale,AL,High
+0,0,0.000908443,Low Risk,36041,Hamilton,NY,Very Low
+0,0,0.0006248406,Low Risk,21037,Campbell,KY,Very Low
+1,1,0.9997825,High Risk,1007,Bibb,AL,High
+0,0,0.00034476083,Low Risk,2066,Copper River (CA),AK,Very Low
+0,0,0.011366322,Low Risk,48195,Hansford,TX,Very Low
+0,0,0.00027553592,Low Risk,38069,Pierce,ND,Very Low
+0,0,0.0012635912,Low Risk,16003,Adams,ID,Very Low
+0,0,0.00041830092,Low Risk,36099,Seneca,NY,Very Low
+0,0,0.0014008364,Low Risk,46053,Gregory,SD,Very Low
+1,1,0.999699,High Risk,21001,Adair,KY,High
+1,1,0.6094835,High Risk,1051,Elmore,AL,Moderate
+0,0,0.053778723,Low Risk,51157,Rappahannock,VA,Very Low
+0,0,0.00048053148,Low Risk,2130,Ketchikan Gateway (B),AK,Very Low
+1,1,0.98246175,High Risk,48325,Medina,TX,High
+1,1,0.9997787,High Risk,13105,Elbert,GA,High
+1,1,0.9998016,High Risk,22039,Evangeline,LA,High
+0,0,0.35570458,Low Risk,4003,Cochise,AZ,Low
+0,0,0.001655612,Low Risk,49045,Tooele,UT,Very Low
+0,0,0.00037771696,Low Risk,24037,St. Mary's,MD,Very Low
+1,1,0.99941516,High Risk,4015,Mohave,AZ,High
+1,1,0.9997751,High Risk,40135,Sequoyah,OK,High
+1,1,0.9997787,High Risk,51660,Harrisonburg City,VA,High
+1,1,0.99946445,High Risk,48317,Martin,TX,High
+1,1,0.96973354,High Risk,45081,Saluda,SC,High
+0,0,0.0002849197,Low Risk,26061,Houghton,MI,Very Low
+1,1,0.9994086,High Risk,5115,Pope,AR,High
+1,1,0.9995486,High Risk,13069,Coffee,GA,High
+0,0,0.0022999898,Low Risk,53051,Pend Oreille,WA,Very Low
+1,1,0.9876742,High Risk,51515,Bedford City,VA,High
+0,0,0.10426275,Low Risk,32027,Pershing,NV,Very Low
